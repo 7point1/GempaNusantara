@@ -7,12 +7,12 @@ Gempa Nusantara is a database of 7,380 macroseismic effects for 1,200 damaging o
 ><p align="justify">S.S. Martin, P.R. Cummins and A.J. Meltzner (2022), Gempa Nusantara: A database of 7,380 macroseismic observations for 1,200 historical earthquakes in Indonesia from 1546 until 1950, <i>Bulletin of the Seismological Society of America</i> (BSSA), https://doi.org/10.1785/0120220047
 </p>
 
+![Figure-1-Github](https://user-images.githubusercontent.com/102340698/198859099-6f6500d8-0afd-402d-b829-2fcf96e39cf5.jpg)
+
 <p align="justify">
 All observations catalogued in Gempa Nusantara can be found in the file titled "<b>GempaNusantara_v1.xlsx</b>" that contains <b>Tables S1, S2 and S3</b>. These are denoted by colour-coded tabs in the spreadsheet and are summarized below and can be cross-referenced with each other. Any subsequent versions to this database will be also hosted here in this GitHub Repository (https://github.com/7point1/GempaNusantara/). The complete citation for this database is the <b>Martin <i>et al.</i> (2022)</b> research paper in BSSA recorded above. 
 </p>
-
-![Figure-1-Github](https://user-images.githubusercontent.com/102340698/198859099-6f6500d8-0afd-402d-b829-2fcf96e39cf5.jpg)
-
+  
 #### Table S1: Index of Events (blue tab)
 ><p align="justify">
 >This table indexes all 1,200 earthquakes scrutinized in the Gempa Nusantara Database. Each event is assigned an alphanumberic Event Identifier (<b>column A</b>), an Event Name (<b>column B</b>), the year (<b>column C</b>), month (<b>column D</b>), day (<b>column E</b>), local time (<b>column F</b>) or UTC if for an instrumented event (<b>column G</b>), maximum EMS-98 intensity, that is, Imax (<b>column H</b>) assigned by us in this study. If a numeric Imax is unavailable, we note (in the following order) whether an earthquake was damaging (D), was felt onshore (F) or at sea (S). We record any comments (<b>column S</b>) relating to a given event with references in <b>Table S3</b>. 
