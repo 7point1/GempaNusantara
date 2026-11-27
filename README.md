@@ -10,7 +10,7 @@ Gempa Nusantara is a database of 7,380 macroseismic effects for 1,200 damaging o
 ![Figure-1-Github](https://user-images.githubusercontent.com/102340698/198859099-6f6500d8-0afd-402d-b829-2fcf96e39cf5.jpg)
 
 <p align="justify">
-All observations catalogued in Gempa Nusantara can be found in the file titled "<b>GempaNusantara_v1.xlsx</b>" that contains <b>Tables S1, S2 and S3</b>. These are denoted by colour-coded tabs in the spreadsheet and are summarized below and can be cross-referenced with each other. Any subsequent versions to this database will be also hosted here in this GitHub Repository (https://github.com/7point1/GempaNusantara/). The complete citation for this database is the <b>Martin <i>et al.</i> (2022)</b> research paper in BSSA recorded below. 
+All observations catalogued in Gempa Nusantara can be found in the file titled "<b>GempaNusantara_v1.xlsx</b>" that contains <b>Tables S1, S2 and S3</b>. These are denoted by colour-coded tabs in the spreadsheet and are summarized below and can be cross-referenced with each other. Any subsequent versions to this database will be also hosted here in this GitHub Repository (https://github.com/7point1/GempaNusantara/). The complete citation for this database is the <b>Martin <i>et al.</i> (2022)</b> research paper in BSSA recorded above. 
 </p>
 
 #### Table S1: Index of Events (blue tab)
