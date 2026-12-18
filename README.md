@@ -3,6 +3,12 @@
 <p align="justify">
 Gempa Nusantara is a database of 7,380 macroseismic effects for 1,200 damaging or significant historical earthquakes in the region of Indonesia from 1546 until 1950 shown in the figure below. This database was compiled by <b>Martin <i>et al.</i> (2022, BSSA)</b> by consulting original private and public documentary materials from the Dutch colonial period as well as newspaper reports. These observations were then used to assign macroseismic intensity using the European Macroseismic Scale (EMS-1998).</p>
 
+> [!NOTE]
+> This is some text inside a box.
+> You can add multiple lines.
+
+Version 2 update in 2027
+
 #### Citing this Database:
 ><p align="justify">S.S. Martin, P.R. Cummins and A.J. Meltzner (2022), Gempa Nusantara: A database of 7,380 macroseismic observations for 1,200 historical earthquakes in Indonesia from 1546 until 1950, <i>Bulletin of the Seismological Society of America</i> (BSSA), https://doi.org/10.1785/0120220047
 </p>
