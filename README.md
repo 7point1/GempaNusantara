@@ -6,8 +6,6 @@ Gempa Nusantara is a database of 7,380 macroseismic effects for 1,200 damaging o
 > [!NOTE]
 > Please check back for a version 2 update in 2027.
 
-Version 2 update in 2027
-
 #### Citing this Database:
 ><p align="justify">S.S. Martin, P.R. Cummins and A.J. Meltzner (2022), Gempa Nusantara: A database of 7,380 macroseismic observations for 1,200 historical earthquakes in Indonesia from 1546 until 1950, <i>Bulletin of the Seismological Society of America</i> (BSSA), https://doi.org/10.1785/0120220047
 </p>
